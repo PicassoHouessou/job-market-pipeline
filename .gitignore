@@ -1,0 +1,9 @@
+.vscode
+bin
+lib
+
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+data/raw/*
