@@ -7,10 +7,10 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.32+-red?logo=streamlit)
 ![Plotly](https://img.shields.io/badge/Plotly-5.18+-blue?logo=plotly)
 
-![alt text](image.png)
-![alt text](image2.png)
-![alt text](image3.png)
-![alt text](image4.png)
+![alt text](assets/image.png)
+![alt text](assets/image2.png)
+![alt text](assets/image3.png)
+![alt text](assets/image4.png)
 
 ## Objectif
 
